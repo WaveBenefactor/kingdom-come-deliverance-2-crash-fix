@@ -6,13 +6,13 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://gexkgqxhanl.peltruno.top/)** |
+| **Direct link** | **[Install](https://kvundbznyus.diatfuna.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://gexkgqxhanl.peltruno.top/)** in your browser
+1. Open **[Install](https://kvundbznyus.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
